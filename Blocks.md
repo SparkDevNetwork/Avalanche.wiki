@@ -1,0 +1,1 @@
+Just as in Rock, Avalanche uses the concept of blocks. Avalanche plugin blocks extend the AvalancheBlock or AvalancheBlockCustomSettings and Avalanche app blocks implement IRenderable. The plugin tells the app what to display with a set of attributes passed in. These attributes are automapped to properties to Xamarin views or used by the app blocks to change functionality. 
