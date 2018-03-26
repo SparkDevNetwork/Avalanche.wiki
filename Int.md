@@ -1,7 +1,7 @@
 Int is short for integer which for all intents and purposes is just a number.
 
 Examples:
-*42
+* 42
 * 1984
 * -1
 
