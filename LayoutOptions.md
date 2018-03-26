@@ -9,3 +9,5 @@ Valid Values:
 * FillAndExpand: no padding around itself and expands.
 * Start: appears at the start of its parent and does not expand.
 * StartAndExpand: appears at the start of its parent and expands.
+
+[More Information](https://developer.xamarin.com/api/type/Xamarin.Forms.LayoutOptions/)
