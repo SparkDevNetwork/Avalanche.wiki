@@ -1,16 +1,16 @@
 **Attributes**
 * Source
-**  string 
-** Audio file to be displayed. Data is parsed through Lava with the request {{parameter}}
+    *  string 
+    * Audio file to be displayed. Data is parsed through Lava with the request {{parameter}}
 * Artist
-** string
-** Artist or speaker's name. Data is parsed through Lava with the request {{parameter}}.
+    *  string
+    * Artist or speaker's name. Data is parsed through Lava with the request {{parameter}}.
 * Title
-** string
-** Title of the audio file. Data is parsed through Lava with the request {{parameter}}.
+    * string
+    * Title of the audio file. Data is parsed through Lava with the request {{parameter}}.
 * AutoPlay
-** bool
-** Start playing audio on load.
+    * bool
+    * Start playing audio on load.
 
 
 **Avalanche.Blocks.AudioPlayerBlock**
