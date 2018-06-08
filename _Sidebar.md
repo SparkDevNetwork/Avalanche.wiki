@@ -13,7 +13,7 @@
    - [Phone Number Login](https://github.com/secc/Avalanche/wiki/Phone-Number-Login)
    - [Preload](https://github.com/secc/Avalanche/wiki/Preload)
    - [Video Player Block](https://github.com/secc/Avalanche/wiki/Video-Player-Block)
- - Custom Attributes
+ - [Custom Attributes](https://github.com/secc/Avalanche/wiki/Custom-Attributes)
    - [Accelerator](https://github.com/secc/Avalanche/wiki/Accelerator)
    - [Binding](https://github.com/secc/Avalanche/wiki/Binding)
    - [Bool](https://github.com/secc/Avalanche/wiki/Bool)
