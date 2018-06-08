@@ -1,6 +1,27 @@
 Just as sites in Rock have layouts Avalanche needs to know how to lay out its blocks. Originally, Avalanche was going to have a handful of prebuilt layouts to choose from. However, in practice this was too limiting and we didn't want to have the burden to imagine every possibility that we may need. This makes the process more difficult and more complicated, but it improves the flexibility of Avalanche.
 
-Layouts are stored as JSON in a Defined Type and are sent with the page when it is requested. The layout is selected by matching the name of the Rock layout to the defined Value. A Layout in Rock is made up of HTML and Zones a layout in Avalanche consists of nested Layout Templates. A block placed in a Zone in Rock is matched to the Layout Template by name. When creating a new layout, you will need to make both a new aspx layout and a defined type.
+Layouts are stored as JSON in a Defined Type and are sent with the page when it is requested. The layout is selected by matching the name of the Rock layout to the defined Value. A Layout in Rock is made up of HTML and Zones a layout in Avalanche consists of nested list of Layout Templates. A block placed in a Zone in Rock is matched to the Layout Template by name. When creating a new layout, you will need to make both a new aspx layout and a defined type.
+
+A Layout Template is a single class representation of the two most straight forward Xamarin Forms layouts --stacklayouts and grids. Note that grids cannot contain blocks, they contain stacklayout which contain blocks.
+
+    [
+      {
+        "Name": string,
+        "Type": "StackLayout" or "Grid",
+        "Row" : int --zero based index of row in parent grid,
+        "Column": int --zero based index of column in parent grid,
+        "RowSpan": int --number of rows to expand to in parent grid,
+        "ColumnSpan": int  --number of columns to expand to in parent grid ,
+        "RowDefinitions": string --defines the size of each row -grid only,
+        "ColumnDefinitions": string --defines the size of each row -grid only,
+        "ScrollY": bool,
+        "ScrollX": bool,
+        "Orientation": "Vertical" or "Horizontal" --determines direction of blocks/child layouts stacking -stack layout only,
+        "Spacing": double -- distance between blocks/child layouts -stacklayout only,
+        "Attributes" : { string: string } - automapped properties,
+        "Children": [] -Subtemplates to be placed inside.
+      }
+    ]
 
 Example Layout Template:
 
