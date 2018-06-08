@@ -2,4 +2,4 @@ In order to give each Avalanche block as much customization as possible the obje
 
 ![Custom Attributes](https://rock.secc.org/Content/RockBlog/CustomAttributes.png)
 
-On each block there is a key value list which will be passed through to Avalanche. Avalanche will automatically convert the text values to the proper type. This wiki documents what the expected values for each type should be. Not all custom attributes are equally as useful.
+On each block there is a key value list which will be passed through to Avalanche. Avalanche will automatically convert the text values to the proper type and apply it to the block. This wiki documents what the expected values for each type should be. Not all custom attributes are equally as useful.
