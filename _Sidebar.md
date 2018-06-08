@@ -3,7 +3,7 @@
  - [Blocks](https://github.com/secc/Avalanche/wiki/Blocks)
    - [Audio Player Block](https://github.com/secc/Avalanche/wiki/Audio-Player-Block)
    - [Button Block](https://github.com/secc/Avalanche/wiki/Button-Block)
-   - [Icon Button](https://github.com/secc/Avalanche/wiki/IconButton)
+   - [Icon Button](https://github.com/secc/Avalanche/wiki/Icon-Button)
    - [Image Block](https://github.com/secc/Avalanche/wiki/Image-Block)
    - [Label Block](https://github.com/secc/Avalanche/wiki/Label-Block)
    - [List View Block](https://github.com/secc/Avalanche/wiki/List-View-Block)
