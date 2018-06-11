@@ -1,4 +1,5 @@
  - [Home](https://github.com/secc/Avalanche/wiki)
+ - [Values](https://github.com/secc/Avalanche/wiki/Values)
  - [Layouts](https://github.com/secc/Avalanche/wiki/Layouts)
  - [Blocks](https://github.com/secc/Avalanche/wiki/Blocks)
    - [Audio Player Block](https://github.com/secc/Avalanche/wiki/Audio-Player-Block)
