@@ -13,14 +13,15 @@ One of the most frequent needs in an app is to show a list of things in a pleasa
         "DescriptionFontSize":double,
         "IconTextColor":color,
         "IconFontSize":double,
-        "ActionType":string
-        "Resource":string
+        "ActionType":string,
+        "Resource":string,
+        "Parameter":string
     }
 
 ### Notes
 Different components can handle the list elements differently. For example the Carousel component doesn't support icons. Most components will only show an icon or image even if both are supplied.
 
-The Id of the list element is very important. On selecting the list element, the Id will be passed to the next page as the parameter. Additionally, when the list view is updated it will look at the Id of every other element and will replace any duplicate Ids. 
+The Id of the list element is very important. On selecting the list element, if no parameter is specified, the Id will be passed to the next page as the parameter. Additionally, when the list view is updated it will look at the Id of every other element and will replace any duplicate Ids. 
 
 One of the most important parts of a list is the ability to select an item and be sent to that resource. When a user selects a list element Avalanche will first check to see if the list element has a defined ActionType and Resource. If those are not included in that particular element, it will fall back to the ActionType and Resource for the block itself.
 
