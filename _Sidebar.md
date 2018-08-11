@@ -1,5 +1,6 @@
  - [Home](https://github.com/secc/Avalanche/wiki)
  - [Values](https://github.com/secc/Avalanche/wiki/Values)
+ - [Lava](https://github.com/secc/Avalanche/wiki/Lava)
  - [ListView](https://github.com/secc/Avalanche/wiki/List-View)
  - [Layouts](https://github.com/secc/Avalanche/wiki/Layouts)
  - [Forms](https://github.com/secc/Avalanche/wiki/Forms)
