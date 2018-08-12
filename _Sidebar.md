@@ -3,6 +3,7 @@
  - [Lava](https://github.com/secc/Avalanche/wiki/Lava)
  - [ListView](https://github.com/secc/Avalanche/wiki/List-View)
  - [Layouts](https://github.com/secc/Avalanche/wiki/Layouts)
+ - [Workflow](https://github.com/secc/Avalanche/wiki/Workflow)
  - [Forms](https://github.com/secc/Avalanche/wiki/Forms)
  - [Blocks](https://github.com/secc/Avalanche/wiki/Blocks)
    - [Audio Player Block](https://github.com/secc/Avalanche/wiki/Audio-Player-Block)
