@@ -1,13 +1,16 @@
 # Starting an Avalanche in About an Hour*
 You don’t need be a developer to set up Avalanche, you just need to be an adventurous nerd. Just as Rock pays dividends to your efforts, Avalanche does take some effort. That effort is what opens up possibilities. This guide is to get you up and running with a very basic app. Where you go from there is up to your imagination. 
+
 While the goal is to get you started with an hour’s worth of work, this doesn’t include the time it takes to download and set up the tools you will need. That being said, we’ll tell you about those tools and how to use them.
 
 ## Prerequisites 
 There are few tools in your belt you will need to get started. Don’t get scared, they aren’t too bad. You will need a running copy of Rock. Let’s not play around on your production server just yet. Either a test server or a local copy running in Visual Studio will do. You will need to use a Windows computer to build the Rock plugin. Eventually, when you start building for iOS you will need to use macOS, but you can test on Android with just Windows for now.
+
 Visual Studio is required to build the plugin and app, but you can use the free Community Edition. You should also be very familiar with Rock and know how to manually install a plugin. 
 
 ## Finding Our Bearings
 Avalanche has two parts: the Rock plugin and the app itself. The app calls home to Rock and the plugin tells the app what to display. Both parts will have to be built and deployed separately. 
+
 We are going to set up the plugin first. Open a copy of Rock in Visual Studio and make sure it succeeds when if you right click on the Rock solution and then click “Build Solution”.
 
 ## Installing and Configuring the Plugin
