@@ -16,4 +16,4 @@ Apps should look and feel native. Webviews are a jarring experience and should o
 
 
 **Big Heaven:**
-The worker is due his wages, but Jesus flips tables. An app can be a great tool to help church members grow and share.  Churches should not need to make major sacrifices to have an app.
+The worker is due his wages, but Jesus flips tables. An app can be a great tool to help church members grow and share.  Churches should not need to spend a fortune to make their app amazing.
