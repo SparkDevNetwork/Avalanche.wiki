@@ -6,6 +6,7 @@
  - [Layouts](https://github.com/secc/Avalanche/wiki/Layouts)
  - [Workflow](https://github.com/secc/Avalanche/wiki/Workflow)
  - [Forms](https://github.com/secc/Avalanche/wiki/Forms)
+ - [Push Notifications](https://github.com/secc/Avalanche/wiki/Push-Notifications)
  - [Blocks](https://github.com/secc/Avalanche/wiki/Blocks)
    - [Audio Player Block](https://github.com/secc/Avalanche/wiki/Audio-Player-Block)
    - [Button Block](https://github.com/secc/Avalanche/wiki/Button-Block)
