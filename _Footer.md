@@ -1,0 +1,1 @@
+Our vision is to see the reach of the web and the power of data to join forces to make disciples.
