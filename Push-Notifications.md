@@ -1,0 +1,1 @@
+This page is a place holder for push notifications. Avalanche supports push notifications through Firebase including targeted push notifications through Rock.
