@@ -6,7 +6,7 @@ While the goal is to get you started with an hour’s worth of work, this doesn�
 ## Prerequisites 
 There are few tools in your belt you will need to get started. Don’t get scared, they aren’t too bad. You will need a running copy of Rock. Let’s not play around on your production server just yet. Either a test server or a local copy running in Visual Studio will do. You will need to use a Windows computer to build the Rock plugin. Eventually, when you start building for iOS you will need to use macOS, but you can test on Android with just Windows for now.
 
-Visual Studio is required to build the plugin and app, but you can use the free Community Edition. You should also be very familiar with Rock and know how to manually install a plugin. Use Rock 1.7.5 or newer, you may need to update your references depending on which version you use.
+Visual Studio is required to build the plugin and app, but you can use the free Community Edition. You should also be very familiar with Rock and know how to manually install a plugin. Use Rock 1.7.5 or newer, you may need to update your references depending on which version you use. The Rockit SDK will not work correctly.
 
 ## Finding Our Bearings
 Avalanche has two parts: the Rock plugin and the app itself. The app calls home to Rock and the plugin tells the app what to display. Both parts will have to be built and deployed separately. 
